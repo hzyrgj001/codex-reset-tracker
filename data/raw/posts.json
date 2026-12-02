@@ -20312,6 +20312,454 @@
     "2127654627101507716"
    ],
    "url": "https://x.com/robertflorea89/status/2127841213009310195"
+  },
+  {
+   "id": "2127921481292435559",
+   "author": "oxdteg",
+   "created_at": "2026-12-02T00:23:10Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/oxdteg/status/2127921481292435559"
+  },
+  {
+   "id": "2127940699756839040",
+   "author": "chen_cauch60272",
+   "created_at": "2026-12-02T01:39:32Z",
+   "text": "@thsottiaux Can this damn \"Selected model is at capacity. Please try a different model.\" issue be resolved once and for all? Or is it just going to persist forever?!?!?!",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/chen_cauch60272/status/2127940699756839040"
+  },
+  {
+   "id": "2127942281915162735",
+   "author": "Geociencioo",
+   "created_at": "2026-12-02T01:45:49Z",
+   "text": "@thsottiaux Maybe they left an Astra schedule task to propagate the reset, but got a selected model is at capacity error xD",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/Geociencioo/status/2127942281915162735"
+  },
+  {
+   "id": "2127944579328651403",
+   "author": "yongshengchen15",
+   "created_at": "2026-12-02T01:54:57Z",
+   "text": "@thsottiaux 能解决一下selected model is at capacity这个问题吗\n？？？？完全用不了，这样搞我还不如买gemini",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/yongshengchen15/status/2127944579328651403"
+  },
+  {
+   "id": "2127957041935507535",
+   "author": "ice2ba",
+   "created_at": "2026-12-02T02:44:28Z",
+   "text": "@thsottiaux Hey Tibo, my Codex account is stuck constantly hitting \"Selected model is at capacity\" and crawling, while a colleague on the exact same network &amp; setup gets instant responses. Looks account-specific—happy to share a /feedback ID if you can take a look!",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/ice2ba/status/2127957041935507535"
+  },
+  {
+   "id": "2127957568240881764",
+   "author": "wastrel_du",
+   "created_at": "2026-12-02T02:46:34Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model!!!!!! \nNot usable at all",
+   "referenced": [
+    "2117283124833055196"
+   ],
+   "url": "https://x.com/wastrel_du/status/2127957568240881764"
+  },
+  {
+   "id": "2127987172976529572",
+   "author": "thsottiaux",
+   "created_at": "2026-12-02T04:44:12Z",
+   "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/thsottiaux/status/2127987172976529572"
+  },
+  {
+   "id": "2127988645961585120",
+   "author": "longhang789",
+   "created_at": "2026-12-02T04:50:03Z",
+   "text": "@thsottiaux All models are displaying the message “Selected model is at capacity. Please try a different model.” They are completely unusable, and I have already turned off automatic subscriptions.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/longhang789/status/2127988645961585120"
+  },
+  {
+   "id": "2127989295583801530",
+   "author": "chuzhngmng39336",
+   "created_at": "2026-12-02T04:52:38Z",
+   "text": "@thsottiaux What's the use of resetting? The Selected model is at capacity. Please try a different model. The model is unusable. If it weren't for the high transfer cost, I would have switched to Gemini. But if this continues, I can't bear it anymore.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/chuzhngmng39336/status/2127989295583801530"
+  },
+  {
+   "id": "2127989460742901859",
+   "author": "tianxiao875",
+   "created_at": "2026-12-02T04:53:18Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/tianxiao875/status/2127989460742901859"
+  },
+  {
+   "id": "2127996127039607192",
+   "author": "clevernicexx",
+   "created_at": "2026-12-02T05:19:47Z",
+   "text": "@thsottiaux CNM,selected model is at capacity. please try a different model.，你重置了有什么用？",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/clevernicexx/status/2127996127039607192"
+  },
+  {
+   "id": "2128004384806273393",
+   "author": "ForgeEver27949",
+   "created_at": "2026-12-02T05:52:36Z",
+   "text": "@_teknowiz_ @thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127903453431398813"
+   ],
+   "url": "https://x.com/ForgeEver27949/status/2128004384806273393"
+  },
+  {
+   "id": "2128006751878619448",
+   "author": "zixuan41305898",
+   "created_at": "2026-12-02T06:02:00Z",
+   "text": "@thsottiaux We're back.\nSelected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/zixuan41305898/status/2128006751878619448"
+  },
+  {
+   "id": "2128007713858990589",
+   "author": "jylin220690",
+   "created_at": "2026-12-02T06:05:50Z",
+   "text": "@thsottiaux Codex is retrying: Reconnecting... 2/5. Selected model is at capacity. Please try a different model 。still",
+   "referenced": [
+    "2122206990101536852"
+   ],
+   "url": "https://x.com/jylin220690/status/2128007713858990589"
+  },
+  {
+   "id": "2128009580689199594",
+   "author": "yivan_ship",
+   "created_at": "2026-12-02T06:13:15Z",
+   "text": "@thsottiaux @CtrlAltDwayne tibo，为啥老是出现Selected model is at capacity. Please try a different model.我只是在正常使用我的账号。你们codex就是这么歧视人的吗？我真是太失望了。",
+   "referenced": [
+    "2127981425240797284"
+   ],
+   "url": "https://x.com/yivan_ship/status/2128009580689199594"
+  },
+  {
+   "id": "2128018348462215410",
+   "author": "Jiangyibc",
+   "created_at": "2026-12-02T06:48:05Z",
+   "text": "@thsottiaux selected model is at capacity….",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/Jiangyibc/status/2128018348462215410"
+  },
+  {
+   "id": "2128027220585464039",
+   "author": "yuren30186272",
+   "created_at": "2026-12-02T07:23:20Z",
+   "text": "@thsottiaux ALWAYS：\n\nSelected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/yuren30186272/status/2128027220585464039"
+  },
+  {
+   "id": "2128030899631767731",
+   "author": "dzdgoat",
+   "created_at": "2026-12-02T07:37:58Z",
+   "text": "@thsottiaux @thsottiaux  Selected model is at capacity. Please try a different model.  Come again",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/dzdgoat/status/2128030899631767731"
+  },
+  {
+   "id": "2128034208534892694",
+   "author": "LuoMoJOKER",
+   "created_at": "2026-12-02T07:51:06Z",
+   "text": "@thsottiaux @LinusMixson Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127979299307430090"
+   ],
+   "url": "https://x.com/LuoMoJOKER/status/2128034208534892694"
+  },
+  {
+   "id": "2128034354077327620",
+   "author": "LuoMoJOKER",
+   "created_at": "2026-12-02T07:51:41Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2084483765158719542"
+   ],
+   "url": "https://x.com/LuoMoJOKER/status/2128034354077327620"
+  },
+  {
+   "id": "2128034705174044710",
+   "author": "LuoMoJOKER",
+   "created_at": "2026-12-02T07:53:05Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/LuoMoJOKER/status/2128034705174044710"
+  },
+  {
+   "id": "2128036376079909142",
+   "author": "wastrel_du",
+   "created_at": "2026-12-02T07:59:43Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.Selected model is at capacity. \nPlease try a different model.Selected model is at capacity. Please try a different model.\nSelected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/wastrel_du/status/2128036376079909142"
+  },
+  {
+   "id": "2128038161058344993",
+   "author": "joy_a_hao",
+   "created_at": "2026-12-02T08:06:49Z",
+   "text": "@thsottiaux @CtrlAltDwayne astra模型又开始流口水了\nSelected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127981425240797284"
+   ],
+   "url": "https://x.com/joy_a_hao/status/2128038161058344993"
+  },
+  {
+   "id": "2128038574457315424",
+   "author": "TwltterProPlus",
+   "created_at": "2026-12-02T08:08:27Z",
+   "text": "@thsottiaux Well Done, Tibo. this is my first time to face the \"at capacity\". IPO? Good Luck, CloseSI https://t.co/3waHSoadUm",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/TwltterProPlus/status/2128038574457315424"
+  },
+  {
+   "id": "2128040979886182502",
+   "author": "ian16214912083",
+   "created_at": "2026-12-02T08:18:01Z",
+   "text": "@thsottiaux It’s literally meaningless when every 6.2 model is at capacity ☹️",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/ian16214912083/status/2128040979886182502"
+  },
+  {
+   "id": "2128042733675892788",
+   "author": "benitavigar",
+   "created_at": "2026-12-02T08:24:59Z",
+   "text": "@thsottiaux selected model is at capacity. please try a different model.\nselected model is at capacity. please try a different model.\nselected model is at capacity. please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/benitavigar/status/2128042733675892788"
+  },
+  {
+   "id": "2128045933208461373",
+   "author": "_PeachTea_xx",
+   "created_at": "2026-12-02T08:37:42Z",
+   "text": "@thsottiaux selected model is at capacity. please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/_PeachTea_xx/status/2128045933208461373"
+  },
+  {
+   "id": "2128047545574359450",
+   "author": "binglanghuman",
+   "created_at": "2026-12-02T08:44:06Z",
+   "text": "@thsottiaux \"At capacity\" has become Codex's most reliable feature. Funny how the subscription payment never has capacity issues.Truly revolutionary. https://t.co/ADYxnrf5st",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/binglanghuman/status/2128047545574359450"
+  },
+  {
+   "id": "2128052711002173568",
+   "author": "ZhangboOooo",
+   "created_at": "2026-12-02T09:04:38Z",
+   "text": "@thsottiaux I have two ChatGPT Plus accounts that I use simultaneously. One of them keeps showing the error message, \"Selected model is at capacity. Please try a different model,\" while the other never encountered this issue—even until its usage limit was reached.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/ZhangboOooo/status/2128052711002173568"
+  },
+  {
+   "id": "2128057078946406516",
+   "author": "w_shise",
+   "created_at": "2026-12-02T09:21:59Z",
+   "text": "@thsottiaux Tibo, People appreciate your clarity. Would you be able to address the \"model at capacity\" issue I spent half of the time in thread waiting for access. https://t.co/kuIdWhDHlX",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/w_shise/status/2128057078946406516"
+  },
+  {
+   "id": "2128059165591642303",
+   "author": "wejeanlin",
+   "created_at": "2026-12-02T09:30:17Z",
+   "text": "@thsottiaux Hey Tibo!!!   “Selected model is at capacity. Please try a different model.” What’s going on? https://t.co/c1KYBC2KSY",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/wejeanlin/status/2128059165591642303"
+  },
+  {
+   "id": "2128065253024088461",
+   "author": "lemonsun1228",
+   "created_at": "2026-12-02T09:54:28Z",
+   "text": "@thsottiaux Selected model is at capacity",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/lemonsun1228/status/2128065253024088461"
+  },
+  {
+   "id": "2128068986583843247",
+   "author": "nikit1121",
+   "created_at": "2026-12-02T10:09:18Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/nikit1121/status/2128068986583843247"
+  },
+  {
+   "id": "2128069933963874788",
+   "author": "windowstable",
+   "created_at": "2026-12-02T10:13:04Z",
+   "text": "@thsottiaux nobody cares since you still didn't fix \"Selected model is at capacity. Please try a different model.\" i can't use models for the past week or so. LITERALLY I CAN'T USE IT. I FEEL SCAMMED",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/windowstable/status/2128069933963874788"
+  },
+  {
+   "id": "2128091265606774901",
+   "author": "UmiUmi587333940",
+   "created_at": "2026-12-02T11:37:50Z",
+   "text": "@thsottiaux 2026-12-02 18:18:27 | 1/5 in 357.9804926s | Selected model is at capacity. Please try a different model.\n2026-12-02 18:18:17 | 1/5 in 366.9808039s | Selected model is at capacity. Please try a different model.\n\nFix it pls",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/UmiUmi587333940/status/2128091265606774901"
+  },
+  {
+   "id": "2128093095359381538",
+   "author": "berxiongda1x",
+   "created_at": "2026-12-02T11:45:06Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/berxiongda1x/status/2128093095359381538"
+  },
+  {
+   "id": "2128093137629565369",
+   "author": "berxiongda1x",
+   "created_at": "2026-12-02T11:45:16Z",
+   "text": "@thsottiaux @MrTacticalX Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127649228642279840"
+   ],
+   "url": "https://x.com/berxiongda1x/status/2128093137629565369"
+  },
+  {
+   "id": "2128101715874611627",
+   "author": "GavinSun813356",
+   "created_at": "2026-12-02T12:19:21Z",
+   "text": "@thsottiaux @ajambrosino Pro Lite user here. Since Dec 1, GPT-6.2 Sol/Astra in Work and Codex have been nearly unusable due to repeated \"Selected model is at capacity\" errors.\n\nRegular ChatGPT works fine. Already escalated to Support. Could your team look into this? https://t.co/W0iRaGIXrJ",
+   "referenced": [],
+   "url": "https://x.com/GavinSun813356/status/2128101715874611627"
+  },
+  {
+   "id": "2128103277950796215",
+   "author": "tyagiai",
+   "created_at": "2026-12-02T12:25:34Z",
+   "text": "@thsottiaux \"Selected model is at capacity. Please try a different model.\"\n\nResets are useless if I can't use the product.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/tyagiai/status/2128103277950796215"
+  },
+  {
+   "id": "2128104930799984860",
+   "author": "tianxiao875",
+   "created_at": "2026-12-02T12:32:08Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model",
+   "referenced": [
+    "2110750421367287996"
+   ],
+   "url": "https://x.com/tianxiao875/status/2128104930799984860"
+  },
+  {
+   "id": "2128106768735858759",
+   "author": "LuoMoJOKER",
+   "created_at": "2026-12-02T12:39:26Z",
+   "text": "@thsottiaux 为什么今天所有的账号都用不了啊？全都是Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/LuoMoJOKER/status/2128106768735858759"
+  },
+  {
+   "id": "2128124084668313897",
+   "author": "QQ871445361645",
+   "created_at": "2026-12-02T13:48:15Z",
+   "text": "@thsottiaux OMG！！！Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/QQ871445361645/status/2128124084668313897"
+  },
+  {
+   "id": "2128151186452951459",
+   "author": "snailgo2up",
+   "created_at": "2026-12-02T15:35:56Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model. 什么情况？",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/snailgo2up/status/2128151186452951459"
+  },
+  {
+   "id": "2128151332574068795",
+   "author": "Yukimi_ai_",
+   "created_at": "2026-12-02T15:36:31Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127647342405054646"
+   ],
+   "url": "https://x.com/Yukimi_ai_/status/2128151332574068795"
+  },
+  {
+   "id": "2128151375104352638",
+   "author": "Yukimi_ai_",
+   "created_at": "2026-12-02T15:36:41Z",
+   "text": "@thsottiaux Selected model is at capacity. Please try a different model.",
+   "referenced": [
+    "2127987172976529572"
+   ],
+   "url": "https://x.com/Yukimi_ai_/status/2128151375104352638"
   }
  ]
 }
